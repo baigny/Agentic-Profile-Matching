@@ -9,6 +9,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from backend import embeddings, fs_tools, vector_store
 
+import utils.transport
+import utils.session
 RESUME_DIR = "data/resumes"
 CANDIDATE_POOL = 30  # chunks pulled from Chroma before aggregating per-resume
 TOP_N = 10
